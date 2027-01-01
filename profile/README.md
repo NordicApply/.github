@@ -28,3 +28,4 @@ NordicApply combines structured CV management, Norwegian job discovery, profile-
 ## Repositories
 
 - **[NordicApply](https://github.com/NordicApply/NordicApply)** — Core full-stack web application, API, background workers, and test suite.
+- **[NordicApply-Mobile](https://github.com/NordicApply/NordicApply-Mobile)** — Mobile application client for NordicApply.
